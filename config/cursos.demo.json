@@ -1,0 +1,40 @@
+{
+  "_nota": "DATOS DE PRUEBA. Catálogo solo para la demo de consola (python -m chatbot.demo --catalogo config/cursos.demo.json) y las pruebas. Los cursos y las fichas son ficticios, y los archivos son PDF marcados MATERIAL DE PRUEBA. NO SE USA CON CLIENTES. Con CHATBOT_MODE=live el arranque rechaza un curso aprobado que use material de prueba.",
+  "de_prueba": true,
+  "cursos": [
+    {
+      "id": "curso-a",
+      "nombre": "Curso ficticio A",
+      "alias": ["curso a", "ficticio a"],
+      "ficha": {
+        "precio": "DATOS DE PRUEBA",
+        "inicio": "DATOS DE PRUEBA",
+        "horario": "DATOS DE PRUEBA",
+        "modalidad": "DATOS DE PRUEBA",
+        "duracion": "DATOS DE PRUEBA",
+        "certificado": "DATOS DE PRUEBA",
+        "requisitos": "DATOS DE PRUEBA"
+      },
+      "promociones": [],
+      "archivos": {"brochure": "brochure-curso-a", "video": "video-curso-a"},
+      "aprobado": true
+    },
+    {
+      "id": "curso-b",
+      "nombre": "Curso ficticio B",
+      "alias": ["curso b", "ficticio b"],
+      "ficha": {
+        "precio": "DATOS DE PRUEBA",
+        "inicio": "DATOS DE PRUEBA",
+        "horario": "DATOS DE PRUEBA",
+        "modalidad": "DATOS DE PRUEBA",
+        "duracion": "DATOS DE PRUEBA",
+        "certificado": "DATOS DE PRUEBA",
+        "requisitos": "DATOS DE PRUEBA"
+      },
+      "promociones": [],
+      "archivos": {"brochure": "brochure-curso-b", "video": "video-curso-b"},
+      "aprobado": true
+    }
+  ]
+}

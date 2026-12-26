@@ -1,0 +1,15 @@
+{
+  "_ejemplo": "Ejemplo de un evento de otro producto de Meta (no WhatsApp). No es real.",
+  "object": "page",
+  "entry": [
+    {
+      "id": "400000000000001",
+      "changes": [
+        {
+          "field": "feed",
+          "value": {"item": "post", "verb": "add"}
+        }
+      ]
+    }
+  ]
+}

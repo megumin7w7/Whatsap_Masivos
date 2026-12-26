@@ -1,0 +1,14 @@
+{
+  "_ejemplo": "Ejemplo de error de límite de tasa (código 130429), escrito a partir de la documentación pública de errores. Ids inventados.",
+  "error": {
+    "message": "(#130429) Rate limit hit",
+    "type": "OAuthException",
+    "code": 130429,
+    "error_data": {
+      "messaging_product": "whatsapp",
+      "details": "Cloud API message throughput has been reached."
+    },
+    "error_subcode": 2494055,
+    "fbtrace_id": "EJEMPLO_TRAZA_LIMITE"
+  }
+}

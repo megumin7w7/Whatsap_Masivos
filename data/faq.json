@@ -1,0 +1,58 @@
+[
+  {
+    "pregunta": "¿Cómo me inscribo en un curso?",
+    "respuesta": "Escríbenos el nombre del curso que te interesa y un asesor te explica los pasos y los documentos que necesitas. El horario y el precio de cada curso están en su ficha."
+  },
+  {
+    "pregunta": "¿Dónde puedo hacer mis preguntas?",
+    "respuesta": "Puedes escribirnos por este mismo chat. Si tu consulta necesita una persona, te pasamos con un asesor."
+  },
+  {
+    "pregunta": "¿Qué hace un asesor?",
+    "respuesta": "Un asesor es una persona del centro que atiende lo que el chat no puede resolver: reclamos, pagos, casos particulares o cuando prefieres hablar con alguien. Te responde durante el horario de atención del centro."
+  },
+  {
+    "pregunta": "¿Qué necesito para inscribirme?",
+    "respuesta": "Lo que pedimos para cada curso aparece en su ficha. Si tienes dudas sobre tus datos o tus documentos, un asesor te orienta."
+  },
+  {
+    "pregunta": "¿Cómo puedo pagar?",
+    "respuesta": "Los medios de pago disponibles se confirman con un asesor. Cuando pagues, guarda tu comprobante y envíanoslo por este chat para registrarlo."
+  },
+  {
+    "pregunta": "¿Cómo recibo el brochure o el temario?",
+    "respuesta": "Dinos el nombre del curso que te interesa y te enviamos el brochure por este chat. Si el curso tiene temario en archivo, también te lo enviamos."
+  },
+  {
+    "pregunta": "¿Puedo ver un video del curso?",
+    "respuesta": "Si el curso tiene un video de presentación, te lo enviamos por este chat. Dinos cuál curso te interesa."
+  },
+  {
+    "pregunta": "¿Dónde queda el centro?",
+    "respuesta": "La dirección del local aparece en la información de contacto del centro. Si necesitas indicaciones para llegar, un asesor te confirma la ubicación."
+  },
+  {
+    "pregunta": "¿Al terminar el curso me dan certificado?",
+    "respuesta": "Lo que se entrega al terminar cada curso está indicado en su ficha. Si tienes una duda puntual sobre el certificado, un asesor te responde."
+  },
+  {
+    "pregunta": "¿Puedo cambiar mi horario o reprogramar una clase?",
+    "respuesta": "Las reprogramaciones se revisan caso por caso. Escribe tu consulta y un asesor la atiende."
+  },
+  {
+    "pregunta": "¿Qué pasa si tengo un reclamo?",
+    "respuesta": "Lamentamos la molestia. Cuéntanos qué pasó y un asesor se comunicará contigo para revisar tu caso."
+  },
+  {
+    "pregunta": "¿Puedo hablar con una persona?",
+    "respuesta": "Sí. Escribe que quieres hablar con un asesor y te pasamos con una persona del centro."
+  },
+  {
+    "pregunta": "¿Hay promociones o descuentos?",
+    "respuesta": "Las promociones vigentes cambian y no todas aplican a todos los cursos. Un asesor te confirma si alguna aplica al curso que te interesa."
+  },
+  {
+    "pregunta": "¿Qué pasa si escribo fuera del horario de atención?",
+    "respuesta": "Tu mensaje queda registrado. Un asesor te responde cuando el centro vuelva a atender."
+  }
+]

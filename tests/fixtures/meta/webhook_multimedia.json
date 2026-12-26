@@ -1,0 +1,54 @@
+{
+  "_ejemplo": "Ejemplo escrito a partir de la documentación pública de Meta. No es un mensaje real: números, ids y textos son inventados.",
+  "object": "whatsapp_business_account",
+  "entry": [
+    {
+      "id": "200000000000001",
+      "changes": [
+        {
+          "field": "messages",
+          "value": {
+            "messaging_product": "whatsapp",
+            "metadata": {
+              "display_phone_number": "15550000001",
+              "phone_number_id": "111111111111111"
+            },
+            "contacts": [
+              {"profile": {"name": "Cliente de ejemplo"}, "wa_id": "51999000002"}
+            ],
+            "messages": [
+              {
+                "from": "51999000002",
+                "id": "wamid.EJEMPLO_AUDIO_1",
+                "timestamp": "1797865201",
+                "type": "audio",
+                "audio": {"id": "EJEMPLO_MEDIA_AUDIO", "mime_type": "audio/ogg; codecs=opus", "voice": true}
+              },
+              {
+                "from": "51999000002",
+                "id": "wamid.EJEMPLO_IMAGEN_1",
+                "timestamp": "1797865202",
+                "type": "image",
+                "image": {"id": "EJEMPLO_MEDIA_IMAGEN", "mime_type": "image/jpeg", "sha256": "EJEMPLO", "caption": "Pie de foto de ejemplo"}
+              },
+              {
+                "from": "51999000002",
+                "id": "wamid.EJEMPLO_VIDEO_1",
+                "timestamp": "1797865203",
+                "type": "video",
+                "video": {"id": "EJEMPLO_MEDIA_VIDEO", "mime_type": "video/mp4", "sha256": "EJEMPLO"}
+              },
+              {
+                "from": "51999000002",
+                "id": "wamid.EJEMPLO_DOCUMENTO_1",
+                "timestamp": "1797865204",
+                "type": "document",
+                "document": {"id": "EJEMPLO_MEDIA_DOCUMENTO", "filename": "ejemplo.pdf", "mime_type": "application/pdf", "sha256": "EJEMPLO", "caption": "Documento de ejemplo"}
+              }
+            ]
+          }
+        }
+      ]
+    }
+  ]
+}

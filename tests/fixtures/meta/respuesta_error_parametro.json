@@ -1,0 +1,13 @@
+{
+  "_ejemplo": "Ejemplo de error definitivo de parámetro (código 100), escrito a partir de la documentación pública de errores. Ids inventados.",
+  "error": {
+    "message": "(#100) Invalid parameter",
+    "type": "OAuthException",
+    "code": 100,
+    "error_data": {
+      "messaging_product": "whatsapp",
+      "details": "Message must be a template message."
+    },
+    "fbtrace_id": "EJEMPLO_TRAZA_PARAMETRO"
+  }
+}

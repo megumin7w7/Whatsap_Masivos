@@ -1,0 +1,284 @@
+text,intent
+"oye, ¿de cuánto es la inversión del curso?",precio
+cuanto valen las clases de excel?,precio
+me puedes decir el costo de la mensualidad porfavor,precio
+cuanto se paga por el curso de diseño grafico,precio
+¿qué tarifa maneja el curso de contabilidad?,precio
+cuanto sale llevar el curso completo al mes,precio
+el precio de la matricula es fijo?,precio
+cuanto cobran por el curso de power bi?,precio
+cuánto costaría el módulo de python para principiantes,precio
+¿el curso tiene algún costo extra además de la cuota?,precio
+precio con tarjeta de credito,precio
+¿cuál es la tarifa de inscripción?,precio
+cuanto es lo que hay que pagar en el primer mes,precio
+cuanto cuesta el curso con certificado incluido,precio
+"me interesa, pero cuanto sale",precio
+qué costo tiene la academia por el curso de excel,precio
+cuánto me sale al mes si llevo el curso de inglés,precio
+¿El curso tiene un precio especial para estudiantes?,precio
+cuanto es el monto total del programa,precio
+¿cuánto vale el curso de marketing digital?,precio
+a qué hora arrancan las clases de la noche,horario
+qué horario manejan los sábados,horario
+¿en qué horas se dictan las clases?,horario
+cuando empieza la clase de la mañana,horario
+tienen turno de tarde?,horario
+¿hasta qué hora hay clases?,horario
+cuál es el horario de atención al público,horario
+las clases son por la noche o de día,horario
+me sirve un horario de fin de semana,horario
+¿a qué hora cierran el local?,horario
+en qué horario empieza el curso de contabilidad,horario
+¿cuántas veces por semana son las clases?,horario
+hay clases los domingos?,horario
+¿qué días y horas tienen clase?,horario
+la clase empieza a las 7?,horario
+horas de clase por las tardes?,horario
+a qué hora es la sesión de práctica,horario
+me puedes indicar el turno de la mañana,horario
+¿el horario se puede cambiar después?,horario
+es virtual o es presencial este curso,modalidad
+las clases se dan en el local o en línea,modalidad
+puedo seguir el curso desde otra ciudad,modalidad
+¿necesito venir al centro o todo es por internet?,modalidad
+¿hay clases en vivo por videollamada?,modalidad
+¿el curso es híbrido?,modalidad
+todo es por la computadora o hay que ir?,modalidad
+¿es sincrónico o asincrónico?,modalidad
+las clases son grabadas para verlas después?,modalidad
+¿se dicta por zoom?,modalidad
+¿hay asistencia presencial en el aula?,modalidad
+¿puedo tomar el curso online desde provincia?,modalidad
+¿el curso se hace en el salón de clases?,modalidad
+es una clase presencial con profesor en aula?,modalidad
+¿se puede llevar desde el celular?,modalidad
+¿es un curso de manera remota?,modalidad
+quiero saber si es en persona o a distancia,modalidad
+"me dijeron que es online, es cierto?",modalidad
+¿las clases son en directo por meet?,modalidad
+¿la modalidad es en línea o en el local físico?,modalidad
+¿cuánto dura el curso en total?,duracion
+¿cuántos meses son de clase?,duracion
+cuánto tiempo dura cada módulo,duracion
+¿de cuántas semanas es el programa?,duracion
+¿cuánto tarda el curso?,duracion
+¿cuántas horas de clase tiene el curso de excel?,duracion
+¿el curso es corto?,duracion
+¿cuántas sesiones tiene el programa en total?,duracion
+¿en cuánto tiempo puedo terminar el curso?,duracion
+¿cuántos días dura el curso intensivo?,duracion
+¿cuál es la duración de la carrera técnica corta?,duracion
+¿cuántos meses demora el curso de diseño?,duracion
+¿cuánto dura el curso de python?,duracion
+¿el programa tiene muchas horas?,duracion
+¿cuántas clases tengo que llevar en total?,duracion
+¿cuánto tiempo tomaría si llevo el curso avanzado?,duracion
+¿la duración es de un trimestre?,duracion
+¿cuántas horas tiene el taller?,duracion
+¿dura más de 6 meses?,duracion
+¿cuántas semanas son en total?,duracion
+¿al terminar el curso recibo algún documento que lo acredite?,certificado
+el curso sirve para mi currículum con su respectivo sustento?,certificado
+me entregan algo que diga que completé el curso?,certificado
+¿emiten constancia de estudios?,certificado
+al final sale un diploma?,certificado
+el certificado lo puedo presentar en mi trabajo?,certificado
+¿tiene certificado internacional?,certificado
+¿me dan papel firmado al acabar?,certificado
+la certificacion es de la academia o de un tercero?,certificado
+¿cuándo recibo mi certificado?,certificado
+si apruebo me dan certificado?,certificado
+¿qué tipo de certificado es?,certificado
+¿el documento final tiene validez?,certificado
+¿qué requisitos debo cumplir para la matrícula?,requisitos
+¿qué necesito saber antes de empezar?,requisitos
+¿hace falta tener experiencia?,requisitos
+¿necesito una computadora potente?,requisitos
+¿se exige tener estudios técnicos previos?,requisitos
+¿qué debo llevar el primer día de clases?,requisitos
+¿hay un examen de ingreso?,requisitos
+¿necesito saber leer y escribir bien para entrar?,requisitos
+¿qué pide la academia para aceptarme?,requisitos
+¿me piden copia de mi DNI?,requisitos
+¿tengo que ser mayor de edad?,requisitos
+¿hace falta un nivel básico de inglés?,requisitos
+¿qué debo tener instalado en mi laptop?,requisitos
+¿el curso es para gente sin conocimientos?,requisitos
+¿necesito saber matemática básica?,requisitos
+"quiero entrar, ¿qué tengo que presentar?",inscripcion
+¿cómo hago para reservar mi vacante?,inscripcion
+¿cómo me registro en el curso?,inscripcion
+"quiero empezar, ¿dónde me anoto?",inscripcion
+me gustaría matricularme esta semana,inscripcion
+¿cómo procedo para inscribirme?,inscripcion
+¿se puede inscribir alguien por otra persona?,inscripcion
+quiero confirmar mi matrícula para el próximo ciclo,inscripcion
+me quiero anotar en el curso de excel,inscripcion
+¿hay que hacer algún trámite para entrar?,inscripcion
+¿cómo le hago para ser alumno?,inscripcion
+¿me ayudan a completar la inscripción por aquí?,inscripcion
+¿hasta cuándo puedo matricularme?,inscripcion
+"quiero apuntarme, ¿cómo es el proceso?",inscripcion
+¿puedo inscribirme por este chat?,inscripcion
+¿tienen folleto impreso o algo para descargar?,brochure
+¿me envías el documento con el detalle del curso?,brochure
+¿hay material informativo que me puedan pasar?,brochure
+mándame la información completa en PDF por favor,brochure
+me pasas el resumen del curso en archivo?,brochure
+¿tienen el silabo en pdf?,brochure
+necesito la ficha técnica del curso,brochure
+¿me puedes enviar la presentación del programa?,brochure
+quiero ver el contenido del curso en documento,brochure
+¿tienen algún catálogo digital?,brochure
+¿hay una guía del curso para descargar?,brochure
+manda el brochure de contabilidad porfa,brochure
+¿me mandas el programa del curso en pdf?,brochure
+envíame los detalles del curso en un archivo,brochure
+¿tienen información escrita del curso?,brochure
+¿tienen algún video donde se vea cómo son las clases?,video
+¿me puedes compartir un clip del curso?,video
+quiero ver una demostración en video,video
+¿hay grabaciones de muestra del curso?,video
+¿tienen un video promocional del programa?,video
+¿hay un video del profesor explicando el curso?,video
+¿me puedes pasar el enlace de YouTube del curso?,video
+me gustaría ver un video antes de decidir,video
+¿tienen videotutorial de muestra?,video
+mándame el video de la academia porfa,video
+¿cómo se ve una clase? ¿hay video?,video
+quiero ver algo en video del contenido,video
+¿tienen algún recorrido en video del local?,video
+¿hay un video corto que explique el curso?,video
+¿puedo ver un fragmento de clase?,video
+¿dónde queda la academia exactamente?,ubicacion
+¿cuál es la dirección del centro?,ubicacion
+¿en qué zona de lima están?,ubicacion
+¿me das la dirección para ir en taxi?,ubicacion
+¿a qué distrito corresponde el local?,ubicacion
+¿tienen algún local cerca de la universidad?,ubicacion
+"quiero ir a visitarlos, ¿dónde están?",ubicacion
+¿cómo llego en micro al centro?,ubicacion
+¿tienen referencia para llegar al local?,ubicacion
+¿queda cerca de la estación de metro?,ubicacion
+¿me pasas la ubicación para ir en carro?,ubicacion
+¿en qué avenida está el local?,ubicacion
+¿hay una sede en el norte de lima?,ubicacion
+¿cuál es la sede más cercana a mi casa?,ubicacion
+¿en qué parte de la ciudad están?,ubicacion
+¿qué formas de pago aceptan?,pago
+¿puedo pagar con Yape?,pago
+¿se puede pagar por Plin?,pago
+¿aceptan billetera digital?,pago
+¿el pago se hace por depósito en cuenta?,pago
+¿me pasan el número de cuenta para depositar?,pago
+¿puedo pagar con tarjeta débito?,pago
+¿pagan con Mastercard en el local?,pago
+¿hay opción de pagar en partes?,pago
+¿qué banco tienen para transferir?,pago
+"ya hice el pago, ¿me confirman?",pago
+me salió un cobro dos veces en mi tarjeta,reclamo
+¿emiten factura por el pago?,pago
+¿cómo puedo pagar desde provincia?,pago
+¿se puede pagar en efectivo?,pago
+¿con qué tarjetas puedo pagar el curso?,pago
+¿hay pago por transferencia interbancaria?,pago
+"buenas, ¿me pueden ayudar con algo?",saludo
+"hola, buenos días",saludo
+"qué tal, cómo va",saludo
+"buenas tardes, espero que estén bien",saludo
+"holaa, ¿me atienden?",saludo
+"buenas noches, ¿hay alguien por ahí?",saludo
+hola como va,saludo
+¡hola! les escribo por el curso,saludo
+ola que tal,saludo
+"buenas, primera vez que escribo",saludo
+hola de nuevo,saludo
+hey buen día,saludo
+saludos cordiales,saludo
+hola amigo,saludo
+"buen día, un gusto saludarlos",saludo
+"perfecto, eso es todo por ahora",despedida
+"bueno, muchas gracias por atenderme",despedida
+"me despido, que tengan buen día",despedida
+"gracias, hablamos después",despedida
+"ok, gracias por la ayuda",despedida
+"listo, nos escribimos",despedida
+"chao, cuídate",despedida
+"gracias, nos vemos en clase",despedida
+"muy amable, gracias y chao",despedida
+"ya quedó todo claro, gracias",despedida
+"gracias, que tengas bonita tarde",despedida
+"ok, hasta la próxima",despedida
+"buen día, gracias por todo",despedida
+"ya me voy, adiós",despedida
+"gracias, eso sería todo",despedida
+¿me puede comunicar con un asesor?,asesor
+quiero hablar con una persona de atención al cliente,asesor
+necesito que me llame alguien del área comercial,asesor
+¿hay alguien real que me pueda responder?,asesor
+prefiero hablar con un humano,asesor
+¿me pasan con un especialista?,asesor
+pásame con alguien que sí sepa del curso,asesor
+necesito hablar con un encargado,asesor
+"quiero que me atienda una persona, el bot no entiende",asesor
+¿me comunican con un asesor por favor?,asesor
+quiero atención personalizada de un asesor,asesor
+¿puedo hablar con un ejecutivo de ventas?,asesor
+necesito que alguien me llame para explicarme,asesor
+¿me pueden atender por teléfono?,asesor
+quiero hablar con alguien de la academia ya,asesor
+hubo un problema con mi pago y quiero reclamar,reclamo
+el curso no cumplió con lo que me vendieron,reclamo
+quiero presentar una queja formal,reclamo
+me cobraron de más y exijo que me devuelvan,reclamo
+"el servicio fue muy malo, estoy molesto",reclamo
+no me contestan los mensajes desde hace días,reclamo
+el profesor faltó y no nos avisaron,reclamo
+"pésima experiencia, quiero una solución ya",reclamo
+"me estafaron con el pago, quiero mi dinero",reclamo
+exijo que me devuelvan lo que pagué,reclamo
+no entregaron el material prometido,reclamo
+"el certificado nunca llegó, quiero explicaciones",reclamo
+quiero denunciar el mal trato del personal,reclamo
+la clase fue cancelada sin aviso y perdí el día,reclamo
+me sentí engañado con la publicidad,reclamo
+¿cuál es la capital de bolivia?,otro
+¿qué tiempo hará mañana en arequipa?,otro
+cuéntame un chiste corto,otro
+¿quién inventó el teléfono?,otro
+recomiéndame una serie para ver en netflix,otro
+¿cuánto es el 20% de 350?,otro
+¿qué opinas del último mundial?,otro
+¿me ayudas a resolver un crucigrama?,otro
+¿cuál es el río más largo del mundo?,otro
+dame una frase motivadora para hoy,otro
+¿qué come un gato?,otro
+¿cómo se cocina arroz con pollo?,otro
+¿qué es la inteligencia artificial?,otro
+¿cuántos habitantes tiene lima?,otro
+¿cuál es tu nombre?,otro
+¿puedes escribirme un poema?,otro
+¿cómo va el dólar hoy?,otro
+¿me recomiendas un restaurante en miraflores?,otro
+¿qué películas de terror hay este año?,otro
+¿el curso incluye un certificado con nota?,certificado
+¿me dan algún reconocimiento al terminar?,certificado
+¿el certificado está avalado por alguna institución?,certificado
+¿qué necesito traer para empezar?,requisitos
+¿tengo que tener algún nivel previo de computación?,requisitos
+¿Para qué fecha arrancan?,inicio
+quisiera saber el día que comienzan las clases,inicio
+cuándo sería la primera clase del curso de inglés,inicio
+cuándo entro a clases,inicio
+a partir de qué día son las clases,inicio
+¿el curso empieza este mes o el siguiente?,inicio
+dime la fecha exacta en que arranca,inicio
+¿cuándo es el próximo comienzo?,inicio
+cuando empiezan las clases de excel básico,inicio
+me dices desde qué día empieza el taller,inicio
+qué día se da la primera clase,inicio
+¿para cuándo es el arranque del curso?,inicio
+en qué fecha tienen el siguiente inicio,inicio
+cuándo inicia la siguiente promoción de clases,inicio
+¿Cuándo comienza el curso de gestión?,inicio

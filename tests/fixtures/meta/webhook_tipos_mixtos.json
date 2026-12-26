@@ -1,0 +1,56 @@
+{
+  "_ejemplo": "Ejemplo escrito para probar la tolerancia del parser: tipos no soportados y mensajes con datos faltantes. No es un mensaje real.",
+  "object": "whatsapp_business_account",
+  "entry": [
+    {
+      "id": "200000000000001",
+      "changes": [
+        {
+          "field": "messages",
+          "value": {
+            "messaging_product": "whatsapp",
+            "metadata": {
+              "display_phone_number": "15550000001",
+              "phone_number_id": "111111111111111"
+            },
+            "messages": [
+              {
+                "from": "51999000003",
+                "id": "wamid.EJEMPLO_INTERACTIVO_1",
+                "timestamp": "1797865400",
+                "type": "interactive",
+                "interactive": {"type": "button_reply", "button_reply": {"id": "EJEMPLO", "title": "Sí"}}
+              },
+              {
+                "from": "51999000003",
+                "id": "wamid.EJEMPLO_STICKER_1",
+                "timestamp": "1797865401",
+                "type": "sticker",
+                "sticker": {"id": "EJEMPLO_STICKER", "mime_type": "image/webp"}
+              },
+              {
+                "from": "51999000003",
+                "id": "wamid.EJEMPLO_TEXTO_2",
+                "timestamp": "1797865402",
+                "type": "text",
+                "text": {"body": "Precio del curso de excel"}
+              },
+              {
+                "from": "51999000003",
+                "id": "wamid.EJEMPLO_SIN_FECHA",
+                "type": "text",
+                "text": {"body": "Hola"}
+              },
+              {
+                "from": "51999000003",
+                "timestamp": "1797865403",
+                "type": "text",
+                "text": {"body": "Hola sin id"}
+              }
+            ]
+          }
+        }
+      ]
+    }
+  ]
+}

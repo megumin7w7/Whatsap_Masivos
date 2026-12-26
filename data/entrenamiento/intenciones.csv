@@ -1,0 +1,602 @@
+text,intent
+cuánto sale el curso,precio
+cuanto cuesta el curso,precio
+cuanto cuesta,precio
+cuánto es la mensualidad,precio
+precio del curso porfa,precio
+¿cuál es el precio?,precio
+cuanto sale llevar excel,precio
+cuanto me cobran por el curso de contabilidad,precio
+que precio tiene el curso,precio
+cuanto vale el curso,precio
+cuánto cobran?,precio
+cual es el costo del curso,precio
+costo del curso?,precio
+en cuanto sale la inscripcion,precio
+cuanto es la cuota,precio
+me das el precio porfa,precio
+q precio tiene?,precio
+cuanto vale llevar el curso de power bi,precio
+cuánto cuesta el módulo de python,precio
+hay descuento si pago al contado,precio
+tienen promocion en el precio?,precio
+cuanto sale por mes,precio
+cuanto es en total,precio
+cuanto pago en total por el curso,precio
+¿cuánto cuesta inscribirme?,precio
+"me sale muy caro, ¿hay algo más barato?",precio
+cuanto vale el certificado y el curso,precio
+precio?,precio
+a cuanto está el curso,precio
+cuánto debo pagar,precio
+qué costo tiene el curso de diseño,precio
+cuanto es la matricula,precio
+cuanto sale el curso con descuento,precio
+dame el precio del curso de excel avanzado,precio
+cuanto sale,precio
+a cuánto está la mensualidad del curso,precio
+cuanto me saldria llevarlo,precio
+hay alguna oferta en el precio,precio
+a qué hora empiezan las clases,horario
+a que hora es el curso,horario
+¿qué horario tienen?,horario
+en que horario dictan el curso,horario
+horario de clases porfa,horario
+cual es el horario del curso,horario
+a qué hora empieza?,horario
+hasta que hora atienden,horario
+que dias son las clases,horario
+qué días hay clases,horario
+los sábados también dan clases?,horario
+a que hora es la clase de hoy,horario
+tienen horario de noche,horario
+hay clases en la mañana,horario
+horario de atencion del local,horario
+a qué hora abren,horario
+hasta qué hora está abierto el local,horario
+en que horas dan clases?,horario
+cuantas horas a la semana son,horario
+mañana o tarde las clases?,horario
+que horario tienen los sabados,horario
+a que hora termina la clase,horario
+me puedes decir el horario porfa,horario
+es en la noche el curso?,horario
+hora de inicio de las clases,horario
+cuando empiezan las clases a diario,horario
+horario?,horario
+cual es el horario de atencion,horario
+los domingos atienden?,horario
+es virtual o presencial,modalidad
+el curso es presencial?,modalidad
+las clases son online?,modalidad
+es en línea o en el local?,modalidad
+puedo llevarlo desde mi casa,modalidad
+es por zoom o es presencial,modalidad
+modalidad del curso?,modalidad
+es semipresencial,modalidad
+las clases son por meet?,modalidad
+si vivo en provincia puedo llevarlo online,modalidad
+hay opcion virtual?,modalidad
+es presencial en el local,modalidad
+puedo ir a clases o es todo por internet,modalidad
+la clase es en vivo o grabada?,modalidad
+¿es 100% virtual?,modalidad
+se da en el local o por videollamada,modalidad
+es grabado o en vivo,modalidad
+hay clases presenciales?,modalidad
+dan clases a distancia?,modalidad
+online o presencial que modalidad tiene,modalidad
+la modalidad es híbrida?,modalidad
+las clases son en directo?,modalidad
+tengo que ir al local o no,modalidad
+el curso se puede llevar por whatsapp o videollamada,modalidad
+es por teams o en persona,modalidad
+puedo llevarlo sin salir de casa,modalidad
+es en vivo por la plataforma,modalidad
+cuanto dura el curso,duracion
+cuantos meses dura,duracion
+de cuantas horas es el curso,duracion
+cuanto tiempo demora el curso,duracion
+que duracion tiene el curso,duracion
+cuántas semanas son,duracion
+cuantas clases son en total,duracion
+dura cuantos meses el curso de excel,duracion
+cuanto tiempo toma terminarlo,duracion
+cuantas horas tiene el programa,duracion
+¿cuánto demora?,duracion
+en cuanto tiempo termino,duracion
+el curso es corto o largo,duracion
+cuantos días dura,duracion
+cuantas semanas dura el curso de contabilidad,duracion
+cuantas horas en total son,duracion
+duracion del curso?,duracion
+cuanto dura la carrera corta,duracion
+dura mucho?,duracion
+cuantas sesiones son,duracion
+cuánto tiempo me lleva,duracion
+en cuantos meses termino,duracion
+es un curso de 3 meses o más,duracion
+cuánto dura cada clase,duracion
+cuantas clases a la semana son,duracion
+cuantos meses son exactamente,duracion
+cuanto demora el curso de power bi,duracion
+duración total?,duracion
+cuántas horas lectivas tiene,duracion
+mucho tiempo es el curso?,duracion
+dan certificado?,certificado
+el curso da certificado,certificado
+al final me dan certificado?,certificado
+¿sale con certificado?,certificado
+el certificado es oficial?,certificado
+certificado al terminar?,certificado
+me entregan diploma o certificado,certificado
+el certificado tiene validez,certificado
+ese certificado sirve para el trabajo?,certificado
+con qué certificado termino,certificado
+qué certificado me dan,certificado
+certificado digital o fisico?,certificado
+el certificado lo dan en el local?,certificado
+cuando me entregan el certificado,certificado
+sí da certificado?,certificado
+con certificado de estudios?,certificado
+llevo el curso y me certifican,certificado
+el diploma está incluido,certificado
+necesito certificado para mi chamba,certificado
+me lo certifican al final,certificado
+el certificado viene con firma?,certificado
+da constancia o certificado,certificado
+certificado reconocido por empresas?,certificado
+hay certificación al concluir,certificado
+me sirve el certificado para postular,certificado
+en el certificado sale mi nombre?,certificado
+dan algún certificado de participación,certificado
+cuánto demora en salir el certificado,certificado
+el certificado tiene costo extra?,certificado
+qué necesito para tener certificado,certificado
+que requisitos piden para entrar,requisitos
+qué requisitos necesito,requisitos
+necesito saber algo previo para llevarlo?,requisitos
+hay que tener experiencia previa?,requisitos
+piden algún requisito,requisitos
+para llevar el curso qué se necesita,requisitos
+debo tener secundaria completa?,requisitos
+necesito laptop para el curso?,requisitos
+qué debo tener en la computadora,requisitos
+hace falta saber ingles?,requisitos
+para entrar hay que dar examen?,requisitos
+con qué edad puedo entrar,requisitos
+requisitos porfa,requisitos
+necesito tener algun conocimiento antes?,requisitos
+qué se necesita para inscribirse en el curso,requisitos
+me piden algún documento?,requisitos
+para llevar python tengo que saber programar?,requisitos
+sirve si nunca he usado excel?,requisitos
+qué software necesito instalar,requisitos
+necesito tener DNI para matricularme,requisitos
+puedo entrar sin tener estudios?,requisitos
+hay requisitos de edad?,requisitos
+requisito: tener internet o algo más?,requisitos
+qué tengo que cumplir para llevarlo,requisitos
+necesito algo de matemáticas para contabilidad?,requisitos
+es para principiantes o avanzados,requisitos
+me sirve si soy de otra carrera,requisitos
+hay que tener cuenta de google o algo así,requisitos
+puedo llevarlo con celular nomás,requisitos
+qué me piden para la matrícula,requisitos
+quiero inscribirme,inscripcion
+como me inscribo?,inscripcion
+quiero matricularme en el curso,inscripcion
+¿cómo hago para matricularme?,inscripcion
+donde me inscribo,inscripcion
+quiero apuntarme al curso,inscripcion
+hay que llenar algun formulario para entrar?,inscripcion
+me apunto para la proxima promocion,inscripcion
+quiero reservar mi cupo,inscripcion
+como reservo un cupo,inscripcion
+quiero entrar al curso de excel,inscripcion
+como hago para empezar el curso,inscripcion
+inscribirme es online?,inscripcion
+quiero matricula para el lunes,inscripcion
+ya quiero inscribirme porfa,inscripcion
+me inscribo hoy mismo,inscripcion
+cómo se paga la matricula y me inscribo,inscripcion
+registrarme en el curso como es,inscripcion
+quiero empezar la proxima semana,inscripcion
+hay cupos disponibles?,inscripcion
+me guardas un cupo,inscripcion
+quiero matricularme con mi hermana,inscripcion
+como puedo asegurar mi vacante,inscripcion
+necesito enviar mis datos para inscribirme,inscripcion
+me pasas el link para inscribirme,inscripcion
+inscripcion abierta?,inscripcion
+quiero pre inscribirme,inscripcion
+puedo inscribirme sin venir al local,inscripcion
+mañana quiero ir a matricularme,inscripcion
+"quiero el curso, como lo compro",inscripcion
+me registro como alumno nuevo?,inscripcion
+"quiero entrar ya, que hago",inscripcion
+me mandas el brochure porfa,brochure
+me pasas el brochure?,brochure
+tienes el brochure del curso?,brochure
+manda el brochure,brochure
+brochure por favor,brochure
+me envías la brochure,brochure
+quiero ver el brochure del curso,brochure
+¿tienen folleto o brochure?,brochure
+me das la info en pdf,brochure
+pasame el pdf del curso,brochure
+tienen algun pdf con el temario,brochure
+mándame la informacion en archivo,brochure
+me puedes enviar el programa del curso en pdf,brochure
+el temario me lo mandas?,brochure
+quiero el folleto con el contenido,brochure
+brochure del curso de power bi porfa,brochure
+manda el pdf de excel avanzado,brochure
+mandame la ficha del curso,brochure
+tienen una presentación del curso?,brochure
+me envían el catálogo de cursos,brochure
+manda info del curso en pdf plis,brochure
+quiero leer el brochure antes de decidir,brochure
+pasa el folleto de contabilidad,brochure
+tiene brochure lo que me dices?,brochure
+brochur porfa,brochure
+me mandas la hoja informativa,brochure
+envíame el documento del curso,brochure
+quiero ver el programa en archivo,brochure
+tienes el catálogo en pdf?,brochure
+mándame la info completa,brochure
+me pasas el broshur,brochure
+dónde puedo ver el temario en pdf,brochure
+tienen video del curso?,video
+me mandas el video porfa,video
+manda el video de presentacion,video
+quiero ver un video del curso,video
+¿tienen algún video explicativo?,video
+pasame el link del video,video
+me envías un video de las clases,video
+tienen video de como son las clases?,video
+puedo ver una clase de muestra en video,video
+hay video de la profe?,video
+mándame el video del curso de excel,video
+quiero ver cómo es el curso en video,video
+video del curso plis,video
+me pasas el video de contabilidad,video
+tienen algún video de muestra,video
+video de power bi porfa,video
+me lo mandas en video?,video
+muestrame un video del curso,video
+hay videos del programa?,video
+me pasas el video introductorio,video
+enviame el vídeo por favor,video
+puedo ver un video antes de inscribirme,video
+video del local tienen?,video
+quiero el video de presentacion del curso de diseño,video
+tienes algún video para ver el contenido?,video
+"me das el video, quiero verlo",video
+donde está el local?,ubicacion
+dónde queda el local,ubicacion
+en que direccion estan,ubicacion
+cual es la direccion del centro,ubicacion
+donde queda el centro de cursos,ubicacion
+estan cerca de la av. larco?,ubicacion
+como llego al local,ubicacion
+me pasas la ubicacion en el mapa,ubicacion
+en que distrito estan?,ubicacion
+donde puedo ir a clases,ubicacion
+estan en lima centro o en otro lado,ubicacion
+dónde están ubicados,ubicacion
+la dirección exacta del local por favor,ubicacion
+queda cerca de un paradero?,ubicacion
+mandame el link de google maps,ubicacion
+por donde queda el centro,ubicacion
+en que cuadra estan?,ubicacion
+tienen local en surco o miraflores,ubicacion
+donde es la sede,ubicacion
+cuál es la sede más cercana,ubicacion
+estan en el centro comercial?,ubicacion
+dónde queda la academia,ubicacion
+cómo llegar al local desde san juan,ubicacion
+tienen sucursal en otra zona?,ubicacion
+la ubicacion del local porfa,ubicacion
+donde queda exactamente,ubicacion
+"estoy perdido, dónde están?",ubicacion
+ubicacion?,ubicacion
+en que piso esta el local,ubicacion
+hay estacionamiento donde queda el centro?,ubicacion
+queda lejos de la estacion?,ubicacion
+como puedo pagar?,pago
+acepta yape?,pago
+puedo pagar con plin,pago
+aceptan tarjeta de credito?,pago
+hay pago en cuotas?,pago
+puedo pagar en efectivo en el local,pago
+como hago el deposito,pago
+a que cuenta deposito,pago
+me das el numero de cuenta para pagar,pago
+pagan con transferencia?,pago
+puedo pagar por partes,pago
+cuál es el medio de pago,pago
+aceptan pago con visa o mastercard,pago
+me cobraron doble,reclamo
+me cobraron dos veces y no se que hacer,reclamo
+ya pagué pero no me aparece,pago
+mande el yape y no se registró,pago
+que cuenta bcp tienen para depositar,pago
+puedo pagar a plazos,pago
+si pago hoy me dan descuento?,pago
+pago con plin o yape,pago
+me llega la factura del pago?,pago
+emiten boleta o factura del pago,pago
+"ya deposité, les mando la captura",pago
+no me llego la confirmacion del pago,pago
+cómo pago la matrícula,pago
+se puede pagar con tarjeta de debito,pago
+cobran comision si pago con tarjeta?,pago
+pago por interbancaria,pago
+hola,saludo
+buenas,saludo
+buenas tardes,saludo
+buenos días,saludo
+holaaa,saludo
+qué tal,saludo
+hola buenas noches,saludo
+ola,saludo
+hey,saludo
+buenas tardes amigo,saludo
+"hola, como estas?",saludo
+buen dia,saludo
+hola que tal,saludo
+hi,saludo
+ey buenas,saludo
+saludos,saludo
+holi,saludo
+"buenas, consulta",saludo
+hola bro,saludo
+buenas noches,saludo
+que onda,saludo
+"hola, ¿hay alguien?",saludo
+bnas,saludo
+oe hola,saludo
+hola!!,saludo
+"buen día, les escribo por un curso",saludo
+"hola, buenas tardes disculpe",saludo
+hola hola,saludo
+buenas. soy nuevo por aca,saludo
+qué hay,saludo
+gracias,despedida
+muchas gracias por la info,despedida
+ok gracias chao,despedida
+chau,despedida
+hasta luego,despedida
+nos vemos,despedida
+bye,despedida
+"ya me voy, gracias",despedida
+"gracias, eso es todo",despedida
+listo gracias,despedida
+"perfecto, gracias, saludos",despedida
+chao chao,despedida
+hasta mañana,despedida
+"ok, luego hablamos",despedida
+gracias por todo,despedida
+"buenas noches, gracias",despedida
+"ya está, muchas gracias de nuevo",despedida
+cuídense,despedida
+nos escribimos luego,despedida
+adios,despedida
+ok thanks,despedida
+gracias bye,despedida
+"chévere gracias, saludos",despedida
+"gracias, después te escribo",despedida
+"ya no necesito nada más, gracias",despedida
+"buen dia, gracias",despedida
+"okey, chau",despedida
+quiero hablar con alguien,asesor
+me comunico con una persona real?,asesor
+pasame con un asesor,asesor
+quiero hablar con un asesor humano,asesor
+necesito hablar con alguien de atención,asesor
+hay alguien que me pueda atender en persona?,asesor
+pásame con una persona porfa,asesor
+quiero que me llame un asesor,asesor
+"no me responde el bot, quiero un humano",asesor
+"ya no quiero hablar con el bot, pasame con alguien",asesor
+quiero hablar con la encargada,asesor
+me llaman por telefono?,asesor
+comunicame con el administrador,asesor
+necesito que me atienda un asesor especializado,asesor
+quiero hablar con un profesor,asesor
+puedo hablar con alguien del área de ventas?,asesor
+pásame con un vendedor,asesor
+atiendeme una persona de verdad,asesor
+quiero hablar con el coordinador del curso,asesor
+me atiende alguien ahorita?,asesor
+quiero conversar con un ser humano,asesor
+me comunico con soporte?,asesor
+puedo hablar con alguien por llamada?,asesor
+"por favor, que me llame alguien",asesor
+eres un bot? quiero hablar con una persona,asesor
+necesito un asesor ya,asesor
+transfiéreme con un agente,asesor
+ayuda de una persona por favor,asesor
+quiero hablar con el jefe,asesor
+me pueden llamar a mi numero?,asesor
+hablar con un asesor de admisiones,asesor
+quiero hacer un reclamo,reclamo
+me cobraron doble y nadie me responde,reclamo
+"es una estafa, quiero mi dinero de vuelta",reclamo
+mal servicio en el local,reclamo
+el profesor no llego a la clase,reclamo
+no me dieron el certificado que prometieron,reclamo
+quiero devolucion de mi pago,reclamo
+no estoy conforme con el curso,reclamo
+me hicieron perder el tiempo,reclamo
+"pésima atención, quiero una solución",reclamo
+la clase se cayó y nadie avisó,reclamo
+quiero poner una queja,reclamo
+"reembolso ya, no es justo",reclamo
+me pasaron mal el link y no pude entrar,reclamo
+el curso no es lo que me ofrecieron,reclamo
+"esto es un abuso, quiero hablar con su jefe",reclamo
+no me contestaron en tres días,reclamo
+me dijeron una cosa y pasó otra,reclamo
+quiero cancelar mi matricula y que me devuelvan,reclamo
+reclamo por el cobro de más,reclamo
+"el video no se abre, nadie me ayuda",reclamo
+me cobraron un monto que no era,reclamo
+ya van dos veces que no llega el material,reclamo
+la atencion fue pesima ayer,reclamo
+los horarios cambiaron y no me avisaron,reclamo
+quiero que me devuelvan la plata,reclamo
+no me sirve el certificado que me dieron,reclamo
+me engañaron con la promocion,reclamo
+no estoy nada contento con el servicio,reclamo
+el profesor me trató mal,reclamo
+mi pago se perdió y nadie responde,reclamo
+como esta el clima hoy en lima?,otro
+cuéntame un chiste,otro
+quien ganó el partido anoche,otro
+qué hora es en japón,otro
+recomiéndame una película,otro
+me puedes ayudar con mi tarea de matemáticas,otro
+qué opinas del fútbol peruano,otro
+cuál es la capital de francia,otro
+dime una receta de ceviche,otro
+cómo se hace un pastel de chocolate,otro
+hay tráfico en la panamericana?,otro
+sabes si va a llover mañana?,otro
+quién es el presidente de chile,otro
+me recomiendas un libro de novela,otro
+cuánto es 15 por 3,otro
+"estoy aburrido, cuéntame algo",otro
+qué música me recomiendas,otro
+cuál es tu color favorito,otro
+me prestas tu celular un momento,otro
+qué día es hoy en el calendario lunar,otro
+cómo está la bolsa de valores hoy,otro
+dame un consejo para dormir mejor,otro
+qué signo soy si nací en marzo,otro
+cuántos años tiene el sol,otro
+"quiero comprar una laptop, cuál me recomiendas",otro
+sabes algún juego para celular,otro
+me cuentas un cuento corto,otro
+cómo estás tú hoy,otro
+es virtual?,modalidad
+las clases son presenciales o por internet,modalidad
+se puede llevar 100% en linea,modalidad
+tengo que asistir al local todos los dias?,modalidad
+clases por videollamada o en salon,modalidad
+el curso es en aula fisica?,modalidad
+es mixto presencial y virtual,modalidad
+se da en directo por zoom,modalidad
+llevo el curso sin ir a la sede,modalidad
+"modalidad online, cierto?",modalidad
+tienen algun video de muestra del curso de python,video
+me podrias mandar un video corto,video
+hay algun clip del curso,video
+pasame el video del profe porfa,video
+puedo ver un video de la clase,video
+tienen videos en youtube del curso,video
+quiero ver como se ve la plataforma en video,video
+mandame el enlace del video de introduccion,video
+me mandas un video de 1 minuto?,video
+video explicativo porfa,video
+"ok perfecto, eso era todo",despedida
+"gracias amigo, saludos",despedida
+hasta pronto,despedida
+"listo, me despido",despedida
+"muchas gracias, buena tarde",despedida
+"bueno, gracias por tu ayuda",despedida
+"ya me quedo claro, gracias",despedida
+"nos hablamos luego, gracias",despedida
+las clases son de lunes a viernes?,horario
+hasta que hora atienden el local?,horario
+a que hora es el turno de la manana,horario
+cual es el turno de la noche,horario
+en que franja horaria dictan,horario
+el horario es flexible?,horario
+a que hora se inicia el turno de tarde,horario
+dan clases los fines de semana?,horario
+aceptan pagos por yape o plin,pago
+puedo pagar con tarjeta en el local,pago
+como pago con transferencia bancaria,pago
+cual es el numero de cuenta de bbva,pago
+se puede pagar en dos cuotas?,pago
+me das el numero de yape para pagar,pago
+emiten comprobante de pago,pago
+pague la cuota pero no me lo registraron,pago
+"precio por favor, quiero saber",precio
+que costo tiene llevar el curso,precio
+cuanto sale el curso de contabilidad basica,precio
+cuanto me costaria el curso completo?,precio
+me dices cuanto sale la inscripcion?,precio
+y el precio cuanto es?,precio
+cuanto cuesta el mes,precio
+cuanto vale la matricula del curso,precio
+que opinas de la comida chifa,otro
+cuantos planetas hay en el sistema solar,otro
+me cuentas un chiste de abogados,otro
+como se dice hola en ingles,otro
+hoy es feriado en peru?,otro
+que pelicula me recomiendas para el fin de semana,otro
+cual es el mejor cafe de lima,otro
+explicame que es la fotosintesis,otro
+cuanto tiempo tengo para terminar,duracion
+hasta cuando dura el curso,duracion
+cuantos meses de clases son,duracion
+el curso dura todo el año?,duracion
+en cuantas semanas acabo,duracion
+cuanto dura el modulo de excel,duracion
+el certificado tiene nombre del curso?,certificado
+al terminar me dan certificado de la carrera,certificado
+emiten certificado con validez oficial,certificado
+con certificado puedo trabajar?,certificado
+el certificado tiene codigo de verificacion,certificado
+tengo que llevar algo el primer dia,requisitos
+hace falta tener cuenta bancaria,requisitos
+necesito conocimientos de word,requisitos
+requiere conocimientos de computacion,requisitos
+para entrar hay minimo de edad?,requisitos
+"buenas tardes, me escuchan?",saludo
+"hola, un gusto",saludo
+ola buenas,saludo
+"buenas, tienen un momento?",saludo
+"hola, buen dia",saludo
+donde queda el instituto,ubicacion
+a donde tengo que ir para clases,ubicacion
+cual es la direccion del local,ubicacion
+queda por el metropolitano?,ubicacion
+quiero hablar con un asesor en vivo,asesor
+llamenme por favor,asesor
+cuándo empieza el curso,inicio
+cuando empieza el curso de excel,inicio
+desde cuándo empiezan las clases,inicio
+desde cuando son las clases,inicio
+qué día inicia el curso,inicio
+fecha de inicio del curso,inicio
+cual es la fecha de inicio,inicio
+cuándo arranca el curso,inicio
+cuando arrancan las clases,inicio
+para cuándo empieza el próximo grupo,inicio
+en qué fecha comienzan,inicio
+cuándo comienzan las clases de inglés,inicio
+cuando inician las clases,inicio
+desde qué fecha empiezo,inicio
+qué fecha arranca el curso,inicio
+cuándo es el inicio del curso,inicio
+a partir de cuándo empiezan,inicio
+en qué mes empieza el curso,inicio
+cuándo es la primera clase,inicio
+fecha de la primera sesión,inicio
+cuando empieza el siguiente ciclo,inicio
+el curso empieza en enero?,inicio
+empiezan en febrero o en marzo,inicio
+cuándo empezaría si me inscribo hoy,inicio
+cuando empiezan las clases de gestion de proyectos,inicio
+xq fecha empieza el curso?,inicio
+cuando empieza el proximo curso pe,inicio
+inicio del curso? cuándo es,inicio
+desde cuándo puedo empezar,inicio
+cuándo comienza el curso de python,inicio
+en qué fecha empiezan las clases de excel,inicio
+cuando arranca el proximo grupo de ingles,inicio
+qué día empiezan,inicio

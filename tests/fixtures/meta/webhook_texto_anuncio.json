@@ -1,0 +1,42 @@
+{
+  "_ejemplo": "Ejemplo escrito a partir de la documentación pública de Meta. No es un mensaje real: números, ids y textos son inventados.",
+  "object": "whatsapp_business_account",
+  "entry": [
+    {
+      "id": "200000000000001",
+      "changes": [
+        {
+          "field": "messages",
+          "value": {
+            "messaging_product": "whatsapp",
+            "metadata": {
+              "display_phone_number": "15550000001",
+              "phone_number_id": "111111111111111"
+            },
+            "contacts": [
+              {"profile": {"name": "Cliente de ejemplo"}, "wa_id": "51999000001"}
+            ],
+            "messages": [
+              {
+                "from": "51999000001",
+                "id": "wamid.EJEMPLO_TEXTO_ANUNCIO_1",
+                "timestamp": "1797865200",
+                "type": "text",
+                "text": {"body": "Hola, quiero info del curso de excel"},
+                "referral": {
+                  "source_url": "https://fb.me/EJEMPLO_ANUNCIO",
+                  "source_type": "ad",
+                  "source_id": "EJEMPLO_ANUNCIO",
+                  "headline": "Curso de Excel básico",
+                  "body": "Texto de ejemplo del anuncio",
+                  "media_type": "image",
+                  "ctwa_clid": "EJEMPLO_CTWA_CLID"
+                }
+              }
+            ]
+          }
+        }
+      ]
+    }
+  ]
+}

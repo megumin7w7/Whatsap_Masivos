@@ -1,0 +1,30 @@
+{
+  "_ejemplo": "Ejemplo escrito a partir de la documentación pública de Meta. Simula un número de teléfono distinto al del centro; no es un mensaje real.",
+  "object": "whatsapp_business_account",
+  "entry": [
+    {
+      "id": "300000000000001",
+      "changes": [
+        {
+          "field": "messages",
+          "value": {
+            "messaging_product": "whatsapp",
+            "metadata": {
+              "display_phone_number": "15550000009",
+              "phone_number_id": "999999999999999"
+            },
+            "messages": [
+              {
+                "from": "51999000004",
+                "id": "wamid.EJEMPLO_OTRO_NUMERO_1",
+                "timestamp": "1797865500",
+                "type": "text",
+                "text": {"body": "Hola"}
+              }
+            ]
+          }
+        }
+      ]
+    }
+  ]
+}

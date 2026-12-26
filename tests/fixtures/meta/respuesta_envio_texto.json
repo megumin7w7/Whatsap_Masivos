@@ -1,0 +1,10 @@
+{
+  "_ejemplo": "Ejemplo de respuesta de la Cloud API a un envío, escrito a partir de la documentación pública. Ids inventados.",
+  "messaging_product": "whatsapp",
+  "contacts": [
+    {"input": "51999000001", "wa_id": "51999000001"}
+  ],
+  "messages": [
+    {"id": "wamid.EJEMPLO_ENVIO_1"}
+  ]
+}

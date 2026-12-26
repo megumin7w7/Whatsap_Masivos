@@ -1,0 +1,56 @@
+{
+  "_nota": "Datos de EJEMPLO. Ninguna ficha está aprobada. El bot no usa fichas con aprobado=false. Reemplazar con las fichas reales del centro; no inventar precios ni fechas.",
+  "cursos": [
+    {
+      "id": "curso-a",
+      "nombre": "Curso A (ejemplo)",
+      "alias": ["curso a", "ejemplo a"],
+      "ficha": {
+        "precio": "por definir",
+        "inicio": "por definir",
+        "horario": "por definir",
+        "modalidad": "por definir",
+        "duracion": "por definir",
+        "certificado": "por definir",
+        "requisitos": "por definir"
+      },
+      "promociones": [],
+      "archivos": {"brochure": "brochure-curso-a", "video": "video-curso-a"},
+      "aprobado": false
+    },
+    {
+      "id": "curso-b",
+      "nombre": "Curso B (ejemplo)",
+      "alias": ["curso b", "ejemplo b"],
+      "ficha": {
+        "precio": "por definir",
+        "inicio": "por definir",
+        "horario": "por definir",
+        "modalidad": "por definir",
+        "duracion": "por definir",
+        "certificado": "por definir",
+        "requisitos": "por definir"
+      },
+      "promociones": [],
+      "archivos": {"brochure": "brochure-curso-b", "video": "video-curso-b"},
+      "aprobado": false
+    },
+    {
+      "id": "curso-c",
+      "nombre": "Curso C (ejemplo)",
+      "alias": ["curso c", "ejemplo c"],
+      "ficha": {
+        "precio": "por definir",
+        "inicio": "por definir",
+        "horario": "por definir",
+        "modalidad": "por definir",
+        "duracion": "por definir",
+        "certificado": "por definir",
+        "requisitos": "por definir"
+      },
+      "promociones": [],
+      "archivos": {"brochure": "brochure-curso-c", "video": "video-curso-c"},
+      "aprobado": false
+    }
+  ]
+}
