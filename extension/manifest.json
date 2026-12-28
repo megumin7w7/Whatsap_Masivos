@@ -1,0 +1,29 @@
+{
+  "manifest_version": 3,
+  "name": "Envío de cursos para WhatsApp Web",
+  "short_name": "Envío de cursos",
+  "version": "1.0.1",
+  "description": "Envía el speech, brochure, video y mensaje adicional de cada curso al chat abierto en WhatsApp Web.",
+  "minimum_chrome_version": "116",
+  "key": "MIIBIjANBgkqhkiG9w0BAQEFAAOCAQ8AMIIBCgKCAQEA2hVQty7XxZ4OkCSDGzLc6rMyDgPKjSS0mUXHqpOiDURjO5lB4ILflUQXZNvNmRnlGrxYrxZeo95uWGiGdymGAckrwVd/+Dq25DovRq5FTfbuI7JktSV2mL00oZuSQe22wEm2/And3ulAh4Mgk93eVl7zp8TK5nb4U6D7VNLuVqcxkWeBeMgHcYb6l3+MG+2IJ/3LKRWHYbO+R1O8Yx1+jjEMXNlD5mkJnX72ftZ1Pn/MsaHoGJQAO2TFGXNXEqFo1Ow3RQe2Fm+BLV2MOBwmlr025vrQgQP5pDPOgRQU6/QCAD6PWpCdJ3L+visKONHWwJ8HIN2ISCKIMmId7QUUDwIDAQAB",
+  "permissions": ["storage", "unlimitedStorage", "sidePanel", "scripting"],
+  "host_permissions": ["https://web.whatsapp.com/*"],
+  "background": { "service_worker": "fondo.js", "type": "module" },
+  "action": { "default_title": "Abrir Envío de cursos" },
+  "side_panel": { "default_path": "panel/panel.html" },
+  "options_page": "cursos/cursos.html",
+  "commands": {
+    "_execute_action": { "suggested_key": { "default": "Alt+Shift+C" } }
+  },
+  "content_scripts": [
+    {
+      "matches": ["https://web.whatsapp.com/*"],
+      "js": ["contenido/identidad.js", "contenido/selectores.js", "contenido/pagina.js", "contenido/envio.js"],
+      "run_at": "document_idle"
+    }
+  ],
+  "content_security_policy": {
+    "extension_pages": "default-src 'self'; script-src 'self' 'wasm-unsafe-eval'; style-src 'self' 'unsafe-inline'; img-src 'self' blob: data:; media-src 'self' blob:; connect-src 'self' blob: data:; object-src 'none'"
+  },
+  "icons": { "16": "iconos/16.png", "32": "iconos/32.png", "48": "iconos/48.png", "128": "iconos/128.png" }
+}

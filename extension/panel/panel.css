@@ -1,0 +1,26 @@
+body{min-height:100vh;display:flex;flex-direction:column}
+header{display:flex;gap:10px;align-items:center;padding:12px 14px;background:var(--sup);border-bottom:1px solid var(--linea);position:sticky;top:0;z-index:2}
+header button{flex:none;font-size:13px}
+main{flex:1;padding:14px;display:grid;gap:14px;align-content:start}
+section{display:grid;gap:12px}
+#aviso{display:grid;gap:8px;justify-items:start}
+#lista{display:grid;gap:6px}
+.curso{width:100%;text-align:left;padding:11px 12px;display:grid;gap:2px}
+.curso b{font-weight:600}
+#volver{justify-self:start;margin-bottom:-8px}
+#c-pasos{display:grid;gap:8px}
+.paso{background:var(--sup);border:1px solid var(--linea);border-radius:8px;padding:10px 12px;display:grid;gap:6px}
+.paso label{display:flex;gap:8px;align-items:center}
+.paso input[type=checkbox]{width:18px;height:18px;accent-color:var(--marca);flex:none}
+.paso pre{margin:0;font:inherit;white-space:pre-wrap;overflow-wrap:anywhere;max-height:150px;overflow:auto;color:var(--suave)}
+.paso.apagado pre,.paso.apagado .det{display:none}
+.paso .mal{color:var(--mal)}.paso .ojo{color:var(--ojo)}
+#pie{position:sticky;bottom:0;padding:12px 14px;background:var(--sup);border-top:1px solid var(--linea)}
+#pie button{width:100%;padding:12px;font-size:15px}
+#e-pasos{margin:0;padding:0;list-style:none;display:grid;gap:6px}
+#e-pasos li{display:flex;justify-content:space-between;gap:10px;padding:9px 12px;background:var(--sup);border:1px solid var(--linea);border-radius:8px}
+#e-pasos .enviado{color:var(--bien)}#e-pasos .error,#e-pasos .dudoso{color:var(--mal)}#e-pasos .enviando{font-weight:650}
+.acciones{display:flex;flex-wrap:wrap;gap:8px}
+#ayuda{padding:10px 14px 16px;border-top:1px solid var(--linea)}
+#ayuda summary{cursor:pointer;color:var(--suave)}#ayuda p{margin:8px 0}
+#diag-res{padding-left:18px;margin:10px 0 0}#diag-res .no{color:var(--mal)}

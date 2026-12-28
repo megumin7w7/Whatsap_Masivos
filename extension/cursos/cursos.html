@@ -1,0 +1,52 @@
+<!doctype html>
+<html lang="es"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Administrar cursos</title>
+<link rel="stylesheet" href="../comun/base.css"><link rel="stylesheet" href="cursos.css"></head>
+<body>
+<header>
+  <h1 class="crece">Administrar cursos</h1>
+  <span id="respaldo-estado" class="chico suave"></span>
+  <button id="exportar">Guardar respaldo</button>
+  <button id="importar">Cargar respaldo</button>
+  <button id="ajustes">Ajustes</button>
+</header>
+<div id="mensaje" class="nota" role="status" hidden></div>
+<div id="cuerpo">
+  <nav aria-label="Cursos">
+    <button class="principal" id="nuevo">Agregar curso</button>
+    <input type="search" id="buscar" placeholder="Buscar curso" aria-label="Buscar curso">
+    <ul id="lista"></ul>
+  </nav>
+  <main>
+    <div id="vacio" class="vacio"><h2></h2><p class="suave"></p></div>
+    <form id="editor" hidden>
+      <div class="fila cabeza">
+        <label class="crece">Nombre del curso<input type="text" id="nombre" maxlength="80" autocomplete="off"></label>
+        <label class="chk"><input type="checkbox" id="activo"> Mostrar en el panel</label>
+      </div>
+      <p class="suave chico">Se envía en este orden. Lo que esté vacío no se envía.</p>
+      <div id="pasos"></div>
+      <div class="fila"><button type="button" id="mas-texto">Agregar texto</button><button type="button" id="mas-archivo">Agregar archivo</button></div>
+      <div id="barra">
+        <button class="principal" id="guardar">Guardar cambios</button>
+        <button type="button" id="descartar">Descartar</button>
+        <span id="sucio" class="suave chico crece"></span>
+        <button type="button" id="duplicar">Duplicar</button>
+        <button type="button" id="eliminar" class="peligro">Eliminar curso</button>
+      </div>
+    </form>
+  </main>
+</div>
+<dialog id="d-ajustes"><form method="dialog">
+  <h2>Ajustes</h2>
+  <label>Tu nombre, para {asesor}<input type="text" id="a-asesor" maxlength="60"></label>
+  <label>Nombre del centro, para {centro}<input type="text" id="a-centro" maxlength="80"></label>
+  <label>Segundos de espera entre mensajes<input type="number" id="a-pausa" min="1" max="30" step="1"></label>
+  <label>Límite de peso para videos, en MB<input type="number" id="a-limite" min="5" max="100" step="1"></label>
+  <p class="chico suave">16 MB es un límite prudente. Súbelo solo si comprobaste que tu WhatsApp acepta más.</p>
+  <p class="chico suave" id="a-espacio"></p>
+  <div class="fila"><button class="principal" value="ok">Guardar ajustes</button><button value="no" formnovalidate>Cancelar</button><button type="button" id="a-historial" class="peligro">Borrar historial de envíos</button></div>
+</form></dialog>
+<dialog id="d-pregunta"><form method="dialog"><h2></h2><p></p><div class="fila" id="d-botones"></div></form></dialog>
+<input type="file" id="f-importar" accept=".zip" hidden>
+<script type="module" src="cursos.js"></script>
+</body></html>

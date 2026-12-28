@@ -1,0 +1,43 @@
+<!doctype html>
+<html lang="es"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width"><title>Envío de cursos</title>
+<link rel="stylesheet" href="../comun/base.css"><link rel="stylesheet" href="panel.css"></head>
+<body>
+<header>
+  <div class="crece"><div class="chico suave" id="destino-rotulo">Se enviará a</div><h1 id="destino" class="corta" aria-live="polite">…</h1></div>
+  <button id="administrar">Administrar cursos</button>
+</header>
+<main>
+  <div id="aviso" class="nota ojo" hidden><p></p><button hidden></button></div>
+
+  <section id="v-envio" hidden>
+    <h2 id="e-titulo"></h2>
+    <div id="e-nota" class="nota" role="status" hidden></div>
+    <ol id="e-pasos"></ol>
+    <div class="acciones" id="e-acciones"></div>
+  </section>
+
+  <section id="v-lista">
+    <input type="search" id="buscar" placeholder="Buscar curso" aria-label="Buscar curso" autocomplete="off">
+    <div id="lista"></div>
+  </section>
+
+  <section id="v-curso" hidden>
+    <button class="enlace" id="volver">Volver a la lista</button>
+    <h2 id="c-nombre"></h2>
+    <div id="c-repetido" class="nota ojo" hidden></div>
+    <div id="c-grupo" class="nota ojo" hidden></div>
+    <label>Nombre del cliente<input type="text" id="cliente" autocomplete="off" placeholder="Opcional" maxlength="60"></label>
+    <div id="c-pasos"></div>
+    <label>Mensaje extra solo para este cliente<textarea id="extra" placeholder="Opcional. Se envía al final." rows="2"></textarea></label>
+    <div id="c-error" class="nota mal" role="alert" hidden></div>
+  </section>
+</main>
+<footer id="pie" hidden><button class="principal" id="enviar"></button></footer>
+<details id="ayuda"><summary>Revisar compatibilidad</summary>
+  <p class="chico suave">Comprueba que la extensión reconoce WhatsApp Web. No envía nada: abre y cierra el menú de adjuntar y la vista previa de un archivo de prueba. Hazlo con un chat abierto donde ya hayas escrito y con la caja de mensaje vacía.</p>
+  <div class="fila"><button id="diag">Revisar ahora</button><button id="diag-copiar" hidden>Copiar informe</button></div>
+  <ul id="diag-res"></ul>
+</details>
+<script src="../contenido/identidad.js"></script>
+<script type="module" src="panel.js"></script>
+</body></html>
