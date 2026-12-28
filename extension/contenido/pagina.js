@@ -40,6 +40,8 @@ globalThis.ECW_PAGINA = (() => {
     return t;
   }
 
+  const limpio = (t) => t.replace(/\s+/g, ' ').trim();
+
   const chat = () => primero(S.chat);
   const pieChat = () => chat()?.querySelector('footer') ?? null;
   const cajaTexto = () => { const c = chat(); return c && primero(S.cajaTexto, c); };
@@ -52,7 +54,7 @@ globalThis.ECW_PAGINA = (() => {
     if (!c) return null;
     for (const s of S.tituloChat) {
       for (const el of c.querySelectorAll(s)) {
-        const t = (textoDe(el) || el.getAttribute('title') || '').replace(/\s+/g, ' ').trim();
+        const t = limpio(textoDe(el) || el.getAttribute('title') || '');
         if (t && visible(el)) return t;
       }
     }
@@ -165,6 +167,16 @@ globalThis.ECW_PAGINA = (() => {
   const marcasPropias = ['[data-testid="fail-container"]', ...[...S.estado.pendiente, ...S.estado.enviado].filter((s) => /^(icono|etiqueta):/.test(s))];
   const esSaliente = (f) => /^true_/.test(f.dataset.id) || !!f.closest(S.mensajeSaliente) || !!f.querySelector(S.mensajeSaliente) || hay(marcasPropias, f);
 
+  // Los últimos mensajes del cliente, del más antiguo al más nuevo. Si llegó desde un anuncio, el primero trae también su título.
+  function loQueEscribio(max = 12) {
+    const textos = [], todas = filas();
+    for (let i = todas.length - 1; i >= 0 && textos.length < max; i--) {
+      const t = esSaliente(todas[i]) ? '' : limpio(textoDe(todas[i])).slice(0, 500);
+      if (t) textos.unshift(t);
+    }
+    return textos;
+  }
+
   // La foto se toma justo antes de enviar; después, `nuevaSaliente` dice cuál es el mensaje que salió.
   const foto = () => { const f = filas().map(idMensaje); return { ids: new Set(f), ultima: f.at(-1), propia: null }; };
   function nuevaSaliente(antes) {
@@ -192,6 +204,73 @@ globalThis.ECW_PAGINA = (() => {
       ultima = actual;
     }
   }
+
+  // ---- Lista de chats ----
+  // WhatsApp abre un chat al bajar el botón del mouse o al soltarlo, según la versión: se hace el clic completo.
+  function pulsar(el) {
+    const r = el.getBoundingClientRect();
+    const datos = { bubbles: true, cancelable: true, composed: true, view: window, button: 0, clientX: r.left + r.width / 2, clientY: r.top + r.height / 2 };
+    const puntero = { ...datos, pointerId: 1, pointerType: 'mouse', isPrimary: true };
+    el.dispatchEvent(new PointerEvent('pointerdown', { ...puntero, buttons: 1 }));
+    el.dispatchEvent(new MouseEvent('mousedown', { ...datos, buttons: 1 }));
+    el.dispatchEvent(new PointerEvent('pointerup', puntero));
+    el.dispatchEvent(new MouseEvent('mouseup', datos));
+    el.dispatchEvent(new MouseEvent('click', datos));
+  }
+  // Espera a que el chat abierto sea el buscado. Se rinde cuando sus mensajes ya cargaron y no es él.
+  async function llego(buscado, esEl, seguir) {
+    const fin = Date.now() + 8000;
+    let antes = '', quietoDesde = Date.now();
+    while (Date.now() < fin && seguir()) {
+      if (titulo() === buscado && esEl()) return true;
+      const ahora = titulo() + filas().map(idMensaje).join();
+      if (ahora !== antes) { antes = ahora; quietoDesde = Date.now(); }
+      // En una PC lenta, el nombre aparece antes que los mensajes.
+      const cargando = titulo() === buscado && !filas().length;
+      if (!cargando && Date.now() - quietoDesde > 2500) return false;
+      await espera(100);
+    }
+    return false;
+  }
+  // Abre un chat desde la lista de la izquierda. Dos clientes pueden llamarse igual: se prueba cada uno hasta que
+  // `esEl` lo confirma. `seguir` permite cortar la búsqueda.
+  async function abrirChat(buscado, esEl, seguir = () => true) {
+    if (titulo() === buscado && esEl()) return true;
+    const lista = S.listaChats.map((s) => document.querySelector(s)).find(Boolean);
+    if (!lista) return false;
+    const probadas = new Set(), fin = Date.now() + 40000;
+    const recorrer = async () => {
+      lista.scrollTop = 0;
+      for (let vuelta = 0; vuelta < 60 && Date.now() < fin && seguir(); vuelta++) {
+        await espera(120); // la lista solo dibuja las filas que están a la vista
+        for (const fila of lista.querySelectorAll(S.filaChat)) {
+          const el = S.nombreEnLista.map((s) => fila.querySelector(s)).find(Boolean);
+          if (!el || limpio(textoDe(el) || el.getAttribute('title') || '') !== buscado) continue;
+          // Las filas se reutilizan al desplazar la lista: se distinguen por su posición.
+          const lugar = Math.round(el.getBoundingClientRect().top + lista.scrollTop);
+          if (probadas.has(lugar)) continue;
+          probadas.add(lugar);
+          pulsar(el);
+          if (await llego(buscado, esEl, seguir)) return true;
+          if (!seguir()) return false;
+        }
+        if (lista.scrollTop + lista.clientHeight >= lista.scrollHeight - 4) break;
+        lista.scrollTop += lista.clientHeight * 0.8;
+      }
+      return false;
+    };
+    if (await recorrer()) return true;
+    // Con el filtro "No leídos" u otro, el chat puede no estar en la lista.
+    const todos = boton(primero(S.filtroTodos));
+    if (!todos || !seguir() || ['aria-selected', 'aria-pressed', 'aria-checked'].some((a) => todos.getAttribute(a) === 'true')) return false;
+    pulsar(todos);
+    await espera(300);
+    probadas.clear();
+    return recorrer();
+  }
+
+  // La vista previa del enlace que se está escribiendo ya terminó de cargar.
+  const enlaceListo = () => { const e = primero(S.previaEnlace); return !!e && !hay([...S.preparando, ...S.estado.subiendo], e); };
 
   // Avisos a la vista. La vista previa también puede ser un "dialog" y mostrar el nombre del archivo:
   // lo que tiene caja de texto o botón enviar no es un aviso.
@@ -280,7 +359,7 @@ globalThis.ECW_PAGINA = (() => {
     return {
       situacion: antes,
       piezas: {
-        'Lista de chats': !!primero(S.listaChats),
+        'Lista de chats': !!primero(S.listaChats)?.querySelector(S.nombreEnLista.join()),
         'Chat abierto': !!chat(),
         'Nombre del chat': !!titulo(),
         'Caja para escribir': !!cajaTexto(),
@@ -300,7 +379,7 @@ globalThis.ECW_PAGINA = (() => {
 
   return {
     habilitado, cajaTexto, identidad, encima, preparando, situacion, botonEnviarTexto, botonesPrevia, botonCerrarPrevia, botonDescartar,
-    contenidoCaja, seleccionar, pegar, vaciar, foto, nuevaSaliente, estadoMensaje, irAlFinal, avisos, rechazo,
+    contenidoCaja, seleccionar, pegar, vaciar, loQueEscribio, abrirChat, enlaceListo, foto, nuevaSaliente, estadoMensaje, irAlFinal, avisos, rechazo,
     campoArchivo, menuAbierto, cerrarMenu, nombres, diagnostico,
   };
 })();

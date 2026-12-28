@@ -121,6 +121,22 @@ export async function revisarArchivo(file, limiteVideoMB) {
   return r;
 }
 
+/** Con esto se reconoce un archivo si se vuelve a cargar la carpeta, aunque el guardado sea el video ya convertido. */
+export const origenDe = (file) => ({ nombre: file.name, tamano: file.size, fecha: file.lastModified });
+/** El registro que se guarda. Copia el contenido: si después mueven o borran el original, el curso no se rompe. */
+export async function prepararArchivo(file, revision, origen = origenDe(file)) {
+  let blob;
+  try {
+    blob = new Blob([await file.arrayBuffer()], { type: revision.tipo });
+  } catch {
+    throw new Error('No se pudo leer. Si está en la nube, descárgalo primero a la PC.');
+  }
+  return {
+    id: crypto.randomUUID(), nombre: limpiarNombre(file.name), tipo: revision.tipo, clase: revision.clase, tamano: blob.size, video: revision.video ?? null,
+    mensajes: revision.mensajes, convertible: revision.convertible, origen, blob,
+  };
+}
+
 export function planConversion(video, bytes, limiteMB) {
   const audio = video.codecAudio ? 96_000 : 0;
   const disponible = (limiteMB * MB * 8 * 0.9) / Math.max(1, video.duracion) - audio;

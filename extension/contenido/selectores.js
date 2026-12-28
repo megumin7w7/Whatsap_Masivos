@@ -7,6 +7,10 @@
 //   etiqueta:texto   elemento cuyo aria-label o title es ese texto, sin contar mayúsculas ni espacios de los extremos
 globalThis.ECW_SELECTORES = {
   listaChats: ['#pane-side', '[data-testid="chat-list"]', '#side [role="grid"]'],
+  // El nombre del cliente en cada fila de esa lista, para abrir los chats de la cola.
+  filaChat: '[role="row"], [role="listitem"]',
+  nombreEnLista: ['[data-testid="cell-frame-title"]', 'span[dir="auto"][title]', 'span[dir="auto"]'],
+  filtroTodos: ['[data-testid="all-filter"]', '#all-filter'],
   qr: ['canvas[aria-label*="QR" i]', '[data-ref] canvas', 'canvas[aria-label*="Scan" i]', 'canvas[aria-label*="Escanea" i]'],
   chat: ['#main', '[data-testid="conversation-panel-wrapper"]'],
   tituloChat: ['header [data-testid~="conversation-info-header-chat-title"]', 'header span[dir="auto"]', 'header span[title]'],
@@ -21,6 +25,8 @@ globalThis.ECW_SELECTORES = {
     'footer [contenteditable="true"][data-tab]',
     'footer [contenteditable="true"]',
   ],
+  // La vista previa de un enlace, sobre la caja de escribir. Mientras carga, el mensaje saldría sin ella.
+  previaEnlace: ['[data-testid="compose-box-link-preview"]'],
   // Botón enviar, en el chat y en la vista previa de archivos. Mientras la vista previa prepara
   // el archivo, el icono es una rueda y solo queda la etiqueta "Enviar 1 seleccionado".
   enviar: [

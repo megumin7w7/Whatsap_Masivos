@@ -1,11 +1,13 @@
 import { crearZip, leerZip } from './zip.js';
 import { listarCursos, listarArchivos, incorporar, nuevoId, leerAjustes, guardarAjustes } from './almacen.js';
+import { claveDe } from './textos.js';
 
 const FORMATO = 'envio-cursos';
 const carpeta = (s) => s.normalize('NFC').replace(/[\\/:*?"<>|\u0000-\u001f.]/g, ' ').replace(/\s+/g, ' ').trim().slice(0, 60) || 'curso';
 
-export async function exportar() {
-  const [cursos, archivos, ajustes] = [await listarCursos(), await listarArchivos(), await leerAjustes()];
+/** Con `ids` guarda solo esos cursos, para compartirlos; eso no cuenta como respaldo. */
+export async function exportar(ids = null) {
+  const [todos, archivos, ajustes] = [await listarCursos(), await listarArchivos(), await leerAjustes()], cursos = todos.filter((c) => !ids || ids.includes(c.id));
   const entradas = [], fichas = [], vistos = new Set();
   for (const [i, c] of cursos.entries()) {
     for (const p of c.pasos) {
@@ -18,11 +20,11 @@ export async function exportar() {
       entradas.push({ nombre: ruta, blob });
     }
   }
-  const { asesor, centro, pausaSeg, limiteVideoMB } = ajustes;
-  const datos = { formato: FORMATO, version: 1, fecha: new Date().toISOString(), ajustes: { asesor, centro, pausaSeg, limiteVideoMB }, cursos, archivos: fichas };
+  const { asesor, centro, pausaSeg, limiteVideoMB, datos: nombresDeDatos } = ajustes;
+  const datos = { formato: FORMATO, version: 1, fecha: new Date().toISOString(), ajustes: { asesor, centro, pausaSeg, limiteVideoMB, datos: nombresDeDatos }, cursos, archivos: fichas };
   entradas.unshift({ nombre: 'catalogo.json', blob: new Blob([JSON.stringify(datos, null, 2)]) });
   const zip = await crearZip(entradas);
-  await guardarAjustes({ ultimoRespaldo: Date.now() });
+  if (!ids) await guardarAjustes({ ultimoRespaldo: Date.now() });
   return zip;
 }
 
@@ -43,16 +45,24 @@ export async function leerRespaldo(file) {
     if (!blob) throw new Error(`Falta "${f.ruta}" dentro del respaldo.`);
     const id = nuevoId();
     ids.set(f.id, id);
-    archivos.push({ id, nombre: String(f.nombre), tipo: String(f.tipo), clase: String(f.clase), tamano: blob.size, video: f.video ?? null, mensajes: Array.isArray(f.mensajes) ? f.mensajes.map(String) : [], convertible: f.convertible === true, blob: new Blob([blob], { type: String(f.tipo) }) });
+    archivos.push({ id, nombre: String(f.nombre), tipo: String(f.tipo), clase: String(f.clase), tamano: blob.size, video: f.video ?? null, mensajes: Array.isArray(f.mensajes) ? f.mensajes.map(String) : [], convertible: f.convertible === true, origen: f.origen ?? null, blob: new Blob([blob], { type: String(f.tipo) }) });
   }
   const cursos = datos.cursos.map((c) => ({
     id: nuevoId(), nombre: String(c.nombre ?? 'Curso'), activo: c.activo !== false, creado: Date.now(),
+    categoria: String(c.categoria ?? ''), claves: (Array.isArray(c.claves) ? c.claves : []).map(String),
+    datos: Object.fromEntries(Object.entries(c.datos ?? {}).map(([k, v]) => [claveDe(k), String(v ?? '')])),
     pasos: (Array.isArray(c.pasos) ? c.pasos : []).filter((p) => p.tipo === 'texto' || p.tipo === 'archivo').map((p) => ({
       id: nuevoId(), tipo: p.tipo, titulo: String(p.titulo ?? ''), activo: p.activo !== false,
       ...(p.tipo === 'texto' ? { texto: String(p.texto ?? '') } : { archivoId: ids.get(p.archivoId) ?? null, como: p.como === 'documento' ? 'documento' : 'auto' }),
     })),
   }));
-  return { cursos, archivos, ajustes: datos.ajustes ?? {}, fecha: datos.fecha };
+  const ajustes = datos.ajustes ?? {};
+  return { cursos, archivos, ajustes: { ...ajustes, datos: (Array.isArray(ajustes.datos) ? ajustes.datos : []).map(String) }, fecha: datos.fecha };
 }
 
-export const importar = (r, reemplazar) => incorporar(r.cursos, r.archivos, reemplazar);
+export async function importar(r, modo) {
+  await incorporar(r.cursos, r.archivos, modo);
+  // Los datos propios que traen esos cursos ({precio}, {inicio}…) también pasan a existir aquí.
+  const { datos } = await leerAjustes(), hay = new Set(datos.map(claveDe)), faltan = r.ajustes.datos.filter((d) => !hay.has(claveDe(d)));
+  if (faltan.length) await guardarAjustes({ datos: [...datos, ...faltan] });
+}

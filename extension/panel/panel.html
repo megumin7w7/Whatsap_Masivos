@@ -1,29 +1,63 @@
 <!doctype html>
 <html lang="es"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width"><title>Envío de cursos</title>
+<script src="../comun/tema.js"></script>
 <link rel="stylesheet" href="../comun/base.css"><link rel="stylesheet" href="panel.css"></head>
 <body>
 <header>
+  <span id="cara" class="ficha" aria-hidden="true"></span>
   <div class="crece"><div class="chico suave" id="destino-rotulo">Se enviará a</div><h1 id="destino" class="corta" aria-live="polite">…</h1></div>
-  <button id="administrar">Administrar cursos</button>
+  <button id="administrar" title="Administrar cursos: agregar, editar o eliminar" aria-label="Administrar cursos">Administrar</button>
 </header>
+<nav id="pestanas" role="tablist" aria-label="Secciones">
+  <button role="tab" id="t-cursos" data-vista="cursos" aria-controls="v-lista">Cursos</button>
+  <button role="tab" id="t-cola" data-vista="cola" aria-controls="v-cola">Cola<span id="n-cola" class="globo" hidden></span></button>
+  <button role="tab" id="t-hoy" data-vista="hoy" aria-controls="v-hoy">Hoy</button>
+</nav>
 <main>
   <div id="aviso" class="nota ojo" hidden><p></p><button hidden></button></div>
 
   <section id="v-envio" hidden>
-    <h2 id="e-titulo"></h2>
+    <div class="cartel">
+      <div class="aro" id="e-aro" aria-hidden="true"><svg viewBox="0 0 48 48"><circle cx="24" cy="24" r="20.5"/><circle cx="24" cy="24" r="20.5" pathLength="100"/></svg><span></span></div>
+      <div class="crece"><h2 id="e-titulo"></h2><p id="e-sub" class="chico suave"></p></div>
+    </div>
     <div id="e-nota" class="nota" role="status" hidden></div>
     <ol id="e-pasos"></ol>
     <div class="acciones" id="e-acciones"></div>
+    <div id="e-cola" hidden><h3></h3><ul class="clientes"></ul></div>
   </section>
 
-  <section id="v-lista">
-    <input type="search" id="buscar" placeholder="Buscar curso" aria-label="Buscar curso" autocomplete="off">
+  <section id="v-lista" role="tabpanel" aria-labelledby="t-cursos">
+    <div id="sugerido" hidden></div>
+    <div class="busca"><input type="search" id="buscar" placeholder="Buscar curso" aria-label="Buscar curso" autocomplete="off" spellcheck="false"></div>
+    <div id="categorias" class="chips" role="group" aria-label="Categorías" hidden></div>
     <div id="lista"></div>
+    <div id="sin-cursos" class="hueco" hidden><p></p><button class="principal" hidden>Agregar cursos</button></div>
+  </section>
+
+  <section id="v-cola" role="tabpanel" aria-labelledby="t-cola" hidden>
+    <div id="cola-llena">
+      <div class="cartel"><div class="crece"><h2 id="cola-titulo"></h2><p id="cola-tiempo" class="chico suave"></p></div></div>
+      <button class="principal ancho" id="cola-enviar"></button>
+      <ul id="cola-lista" class="clientes"></ul>
+      <button class="enlace" id="cola-vaciar">Vaciar la cola</button>
+    </div>
+    <div id="cola-vacia" class="hueco">
+      <h2>Atiende a varios de una vez</h2>
+      <p>Abre el chat de un cliente y toca el botón de la cola en el curso que pide. Pasa al siguiente chat y repite. Cuando los tengas, se envían uno tras otro mientras haces otra cosa.</p>
+    </div>
+    <p class="chico suave">Hasta 10 clientes por vez, con una pausa entre cada uno. Úsala con personas que te escribieron: enviar a muchos que no te esperan puede hacer que WhatsApp bloquee tu número.</p>
+  </section>
+
+  <section id="v-hoy" role="tabpanel" aria-labelledby="t-hoy" hidden>
+    <h2 id="hoy-titulo"></h2>
+    <div id="hoy-cursos" class="chips envuelve"></div>
+    <ul id="hoy-lista" class="clientes"></ul>
+    <button id="hoy-excel">Descargar los últimos 30 días en Excel</button>
   </section>
 
   <section id="v-curso" hidden>
-    <button class="enlace" id="volver">Volver a la lista</button>
-    <h2 id="c-nombre"></h2>
+    <div class="fila cabeza"><button class="solo" id="volver" title="Volver a la lista (Esc)" aria-label="Volver a la lista"></button><span id="c-ficha" class="ficha" aria-hidden="true"></span><h2 id="c-nombre" class="crece"></h2><button class="solo" id="editar" title="Editar este curso" aria-label="Editar este curso"></button></div>
     <div id="c-repetido" class="nota ojo" hidden></div>
     <div id="c-grupo" class="nota ojo" hidden></div>
     <label>Nombre del cliente<input type="text" id="cliente" autocomplete="off" placeholder="Opcional" maxlength="60"></label>
@@ -32,7 +66,8 @@
     <div id="c-error" class="nota mal" role="alert" hidden></div>
   </section>
 </main>
-<footer id="pie" hidden><button class="principal" id="enviar"></button></footer>
+<footer id="pie" hidden><button id="encolar" title="Agregar a la cola">A la cola</button><button class="principal crece" id="enviar"></button></footer>
+<div id="cuenta" role="alert" hidden><span class="crece"></span><button>Cancelar</button><i></i></div>
 <details id="ayuda"><summary>Revisar compatibilidad</summary>
   <p class="chico suave">Comprueba que la extensión reconoce WhatsApp Web. No envía nada: abre y cierra el menú de adjuntar y la vista previa de un archivo de prueba. Hazlo con un chat abierto donde ya hayas escrito y con la caja de mensaje vacía.</p>
   <div class="fila"><button id="diag">Revisar ahora</button><button id="diag-copiar" hidden>Copiar informe</button></div>

@@ -100,14 +100,59 @@ export async function guardarCurso(curso, archivosNuevos = [], { base, forzar = 
   return guardado;
 }
 
-export async function eliminarCurso(id) {
+/** Guarda varios cursos de una vez: quedan todos o no queda ninguno. */
+export async function guardarVarios(lista, archivosNuevos = []) {
   await transaccion(['cursos', 'archivos'], 'readwrite', async (cursos, archivos) => {
-    cursos.delete(id);
+    const todos = await pedido(cursos.getAll());
+    let orden = Math.max(-1, ...todos.map((c) => c.orden ?? 0)) + 1;
+    for (const a of archivosNuevos) archivos.put(a);
+    for (const c of lista) {
+      const actual = todos.find((x) => x.id === c.id);
+      cursos.put({ ...c, orden: c.orden ?? actual?.orden ?? orden++, creado: actual?.creado ?? Date.now(), modificado: Math.max(Date.now(), (actual?.modificado ?? 0) + 1) });
+    }
     await limpiarHuerfanos(cursos, archivos);
   });
   await anotarCambio();
   canal.postMessage('cambio');
 }
+
+/**
+ * Pone `archivo` en los pasos que cumplen `esEl(paso, curso)` y descarta el anterior si ya nadie lo usa.
+ * Devuelve qué cursos cambiaron: Map de id a { antes, despues }, con su fecha de modificación.
+ */
+export async function cambiarArchivo(esEl, archivo) {
+  const cambios = await transaccion(['cursos', 'archivos'], 'readwrite', async (cursos, archivos) => {
+    const r = new Map();
+    for (const c of await pedido(cursos.getAll())) {
+      if (!c.pasos.some((p) => esEl(p, c))) continue;
+      const despues = Math.max(Date.now(), (c.modificado ?? 0) + 1);
+      cursos.put({ ...c, modificado: despues, pasos: c.pasos.map((p) => (esEl(p, c) ? { ...p, archivoId: archivo.id, como: 'auto' } : p)) });
+      r.set(c.id, { antes: c.modificado ?? null, despues });
+    }
+    if (r.size) archivos.put(archivo);
+    await limpiarHuerfanos(cursos, archivos);
+    return r;
+  });
+  if (cambios.size) await anotarCambio();
+  canal.postMessage('cambio');
+  return cambios;
+}
+
+/** Elimina cursos y devuelve lo eliminado, para poder deshacerlo con guardarVarios(cursos, archivos). */
+export async function eliminarCursos(ids) {
+  const quitado = await transaccion(['cursos', 'archivos'], 'readwrite', async (cursos, archivos) => {
+    const antes = await pedido(cursos.getAll()), fuera = antes.filter((c) => ids.includes(c.id)), quedan = usados(antes.filter((c) => !ids.includes(c.id)));
+    const suyos = [];
+    for (const id of usados(fuera)) if (!quedan.has(id)) { const a = await pedido(archivos.get(id)); if (a) suyos.push(a); }
+    for (const c of fuera) cursos.delete(c.id);
+    await limpiarHuerfanos(cursos, archivos);
+    return { cursos: fuera, archivos: suyos };
+  });
+  await anotarCambio();
+  canal.postMessage('cambio');
+  return quitado;
+}
+export const eliminarCurso = (id) => eliminarCursos([id]);
 
 export async function reordenar(ids) {
   await transaccion(['cursos'], 'readwrite', async (cursos) => {
@@ -120,19 +165,29 @@ export async function reordenar(ids) {
   canal.postMessage('cambio');
 }
 
-export async function incorporar(cursosNuevos, archivosNuevos, reemplazar) {
+const mismoNombre = (a, b) => a.trim().toLocaleLowerCase('es') === b.trim().toLocaleLowerCase('es');
+/**
+ * Trae cursos de un respaldo. modo: 'agregar' a los que hay, 'actualizar' los que se llaman igual y agregar el resto,
+ * o 'reemplazar' todo.
+ */
+export async function incorporar(cursosNuevos, archivosNuevos, modo = 'agregar') {
   await transaccion(['cursos', 'archivos'], 'readwrite', async (cursos, archivos) => {
-    let orden = 0;
-    if (reemplazar) { cursos.clear(); archivos.clear(); }
-    else orden = Math.max(-1, ...(await pedido(cursos.getAll())).map((c) => c.orden ?? 0)) + 1;
+    if (modo === 'reemplazar') { cursos.clear(); archivos.clear(); }
+    const hay = await pedido(cursos.getAll());
+    let orden = Math.max(-1, ...hay.map((c) => c.orden ?? 0)) + 1;
     for (const a of archivosNuevos) archivos.put(a);
-    for (const c of cursosNuevos) cursos.put({ ...c, orden: orden++, modificado: Date.now() });
+    for (const c of cursosNuevos) {
+      const igual = modo === 'actualizar' && hay.find((x) => mismoNombre(x.nombre, c.nombre));
+      cursos.put({ ...c, ...(igual ? { id: igual.id, creado: igual.creado } : {}), orden: igual ? igual.orden : orden++, modificado: Math.max(Date.now(), (igual?.modificado ?? 0) + 1) });
+    }
+    await limpiarHuerfanos(cursos, archivos);
   });
   await anotarCambio();
   canal.postMessage('cambio');
 }
 
-export const AJUSTES_BASE = { asesor: '', centro: '', pausaSeg: 2, limiteVideoMB: 16, ultimoRespaldo: 0, ultimoCambio: 0 };
+// datos: nombres de los datos propios de cada curso (precio, inicio…). avisar: notificación al terminar un envío.
+export const AJUSTES_BASE = { asesor: '', centro: '', pausaSeg: 2, limiteVideoMB: 16, datos: [], avisar: true, ultimoRespaldo: 0, ultimoCambio: 0 };
 const anotarCambio = () => leerAjustes().then((a) => chrome.storage.local.set({ ajustes: { ...a, ultimoCambio: Date.now() } }));
 export async function leerAjustes() {
   const { ajustes } = await chrome.storage.local.get('ajustes');

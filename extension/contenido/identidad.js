@@ -13,3 +13,7 @@ globalThis.ECW_MISMO_CHAT = (a, b) => {
   const otraHuella = a.huella?.length > 0 && b.huella?.length > 0 && !a.huella.some((x) => b.huella.includes(x));
   return !otroId && !otraHuella;
 };
+// Para enviar en un chat que abrió la extensión, y no la persona, no basta con que nada lo contradiga:
+// además del nombre, tiene que coincidir algún mensaje o el identificador.
+globalThis.ECW_CHAT_SEGURO = (a, b) => globalThis.ECW_MISMO_CHAT(a, b)
+  && ((a.huella ?? []).some((x) => b.huella?.includes(x)) || (a.ids ?? []).some((x) => b.ids?.includes(x)));
